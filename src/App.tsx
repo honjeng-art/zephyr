@@ -9,7 +9,7 @@ function App() {
 
     if(!ctx) return;
 
-    ctx.fillStyle = '#64748b';
+    ctx.fillStyle = '#0d9488';
     ctx.fillRect(100, 100, 160, 80);
   }, []);
 
